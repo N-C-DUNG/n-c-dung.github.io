@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Money Promise</title>
+<meta name="description" content="What Money Promise reads, where it is stored, where it is sent, and how to delete it.">
+<style>
+  :root { color-scheme: light dark; --bg: #ffffff; --fg: #0f172a; --muted: #475569; --line: #e2e8f0; --soft: #f1f5f9; --link: #2563eb; --mark: #fef3c7; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0b1220; --fg: #f1f5f9; --muted: #94a3b8; --line: #1e293b; --soft: #111a2e; --link: #7aa2ff; --mark: #3b2f0b; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 28px 18px 64px; }
+  h1 { font-size: 28px; line-height: 1.25; margin: 0 0 6px; }
+  h2 { font-size: 20px; margin: 34px 0 10px; padding-top: 8px; border-top: 1px solid var(--line); }
+  .muted { color: var(--muted); font-size: 14px; }
+  a { color: var(--link); }
+  .lang { float: right; font-size: 14px; }
+  .box { background: var(--soft); border-radius: 14px; padding: 14px 16px; margin: 16px 0; }
+  .table { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 14.5px; min-width: 620px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--line); }
+  th { font-size: 13px; color: var(--muted); font-weight: 600; }
+  td:first-child { font-weight: 600; width: 22%; }
+  ul { padding-left: 20px; }
+</style>
+</head>
+<body>
+<main>
+<a class="lang" href="quyen-rieng-tu.html">Tiếng Việt</a>
+<h1>Privacy Policy</h1>
+<p class="muted">Money Promise · Effective 26 December 2026<br>
+Developer: N.C.D Smart App · Android (Google Play), iPhone (App Store) · App ID: app.moneypromise</p>
+
+<div class="box">
+<strong>In short:</strong> everything you record (goals, budget, income and spending, balances) stays on your phone.
+The app has no accounts and no server that stores your data. It shows no ads, and it doesn't sell or share your data with anyone.
+A few features rely on outside services (speech recognition, reading text in images on Android, update checks, your phone's own backup); each is listed below.
+</div>
+
+<h2>1. Who we are and how to reach us</h2>
+<p>Money Promise is developed by N.C.D Smart App. For privacy questions or deletion requests, write to
+<a href="mailto:moneypromise.support@gmail.com">moneypromise.support@gmail.com</a>, or in the app go to <em>Account › Contact and feedback</em>.</p>
+
+<h2>2. What the app reads, where it is stored, where it goes, how to delete it</h2>
+<div class="table">
+<table>
+<tr><th>Data</th><th>Where it is stored</th><th>Where it is sent</th><th>How to delete it</th></tr>
+<tr><td>What you enter: goals, income, budget, entries, wallet, cards, reminders</td>
+<td>On your phone, in the app's private storage. The app also keeps one start-of-day copy and one copy taken before a restore, in the same place.</td>
+<td>Nowhere.</td>
+<td><em>Account › Delete all data</em>, or uninstall the app.</td></tr>
+<tr><td>Notifications from the apps you choose (Android, when Auto-record is on)</td>
+<td>Android passes notifications to the app; the app only takes ones from the apps you chose that contain digits. They wait in an on-device queue until the app sorts them. Balance-change alerts become entries (amount, time, transfer note, balance). Alerts with an amount the app can't read yet are kept up to 7 days, with long numbers hidden, so you can teach the format.</td>
+<td>Nowhere. Read and processed on the phone.</td>
+<td>OTP messages are replaced with the word "OTP" before saving. Everything else is dropped right away. Turn it off on the Auto-record screen or in your phone's Settings. <em>Delete all data</em> also clears the queue.</td></tr>
+<tr><td>Alerts from Shortcuts (iPhone, if you set up an automation)</td>
+<td>Shortcuts passes the bank alert text to the app; the app logs it on the phone and sorts it into your records.</td>
+<td>Nowhere.</td>
+<td><em>Delete all data</em>; or delete the automation in the Shortcuts app.</td></tr>
+<tr><td>Screenshots you pick (Import from images, Teach a format)</td>
+<td>Text is read on the phone (Android: Google ML Kit with the model inside the app; iPhone: Apple Vision). The app keeps the text it read, not the image.</td>
+<td>Neither the image nor its text is sent. The ML Kit library on Android sends technical information to Google (see section 3).</td>
+<td>The image stays in your photo library; the app never deletes your photos. The app's temporary copies are removed by <em>Delete all data</em>.</td></tr>
+<tr><td>Voice (microphone button, Android Quick Settings tile)</td>
+<td>The app only listens while you tap to speak. It keeps the recognized words (for example "coffee 35 thousand") as the entry's note.</td>
+<td>Your phone's speech service turns speech into text: Google's on Android, Apple's on iPhone. Audio may be sent to Google's or Apple's servers for processing under their policies. The app itself does not send or store audio.</td>
+<td>Delete the entry, or <em>Delete all data</em>. Voice history kept by Google/Apple: manage it in your Google account or iPhone Settings.</td></tr>
+<tr><td>Update checks</td>
+<td>Nothing of yours is stored.</td>
+<td>Each time the app opens, it asks Expo's server (the company behind the app platform, in the USA) whether a new version exists. The request includes the operating system, the project ID, the running version and a random token for this installation. No money data or personal information. The server sees your IP address, as with any connection.</td>
+<td>Nothing to delete on the app side.</td></tr>
+<tr><td>Your phone's automatic backup</td>
+<td>Android: the app turns off automatic backup, so its data is not copied to Google Drive. When you move to a new phone directly (cable or wireless transfer), Android may still copy the app's data across. iPhone: if iCloud Backup is on, the app's data is included in your iCloud backup.</td>
+<td>Android: not sent online. iPhone: to your own iCloud account, held by Apple. The app can't read that backup.</td>
+<td>iPhone: delete the backup in iCloud settings. <em>Delete all data</em> only deletes data on the phone; an older iCloud backup remains until the phone backs up again or you delete it.</td></tr>
+<tr><td>Backup files you export (Back up data)</td>
+<td>The app creates a file with all your data and opens your phone's Share sheet.</td>
+<td>Wherever you choose (Drive, chat, email...). The file has no password: keep it somewhere only you can open.</td>
+<td>Delete the file where you saved it.</td></tr>
+<tr><td>Feedback email</td>
+<td>Not stored.</td>
+<td>When you tap <em>Contact and feedback</em>, the app opens your email app with the app version, operating system and language filled in. No money data. You review it before sending.</td>
+<td>Ask us by email to delete your message.</td></tr>
+</table>
+</div>
+
+<h2>3. Outside services the app uses</h2>
+<ul>
+<li><strong>Speech recognition:</strong> Google (Android), Apple (iPhone). Only when you tap to speak.
+<a href="https://policies.google.com/privacy">Google's policy</a> ·
+<a href="https://www.apple.com/legal/privacy/">Apple's policy</a>.</li>
+<li><strong>Update checks:</strong> Expo (650 Industries, Inc.).
+<a href="https://expo.dev/privacy-explained">Expo's privacy explanation</a>.</li>
+<li><strong>Reading text in images on Android:</strong> Google's ML Kit library, running on the phone. According to Google, it sends technical information
+(device maker, model, OS version, app name and version, a per-installation ID) for diagnostics and usage analytics; it does not send images or the text in them.
+<a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a>.</li>
+<li><strong>Reminder notifications:</strong> scheduled and shown by the phone itself, with no server involved.</li>
+</ul>
+
+<h2>4. Permissions the app asks for</h2>
+<ul>
+<li><strong>Notification access</strong> (Android): to record spending automatically. The app explains what it reads before opening the permission screen, and only reads after you tap Agree.</li>
+<li><strong>Microphone and speech recognition:</strong> to record entries by voice.</li>
+<li><strong>Photos:</strong> only the images you pick, to read their text.</li>
+<li><strong>Notifications:</strong> to send spending reminders, if you turn them on.</li>
+</ul>
+<p>If you decline a permission, that feature doesn't work; the rest of the app still does.</p>
+
+<h2>5. What the app does not do</h2>
+<ul>
+<li>It never asks for bank passwords, OTP codes or card numbers.</li>
+<li>It doesn't move money, hold money or connect to your bank account.</li>
+<li>No ads, no tracking across other apps or websites, no selling data.</li>
+<li>No user accounts and no server that stores your records.</li>
+</ul>
+
+<h2>6. How long data is kept, and deletion</h2>
+<p>Your data stays on the phone until you delete it. In the app, <em>Account › Delete all data</em> removes: your main data, start-of-day copies,
+the copy kept before a restore, the iPhone alert log, the Android alert and voice queues, scheduled reminders and the app's temporary files.
+Uninstalling the app also removes data on the phone. Things outside the app (backup files you saved, iCloud backups, voice history at Google/Apple)
+are deleted where they are. Because we don't hold your data, there is nothing for us to delete on your behalf.</p>
+
+<h2>7. Security</h2>
+<p>Data lives in the app's private area, which other apps can't read. We recommend using a screen lock. Reminders may show amounts on the lock screen:
+turn some off in <em>Reminder settings</em> if you prefer.</p>
+
+<h2>8. Children</h2>
+<p>The app is meant for adults managing their own spending and is not directed at children under 13.</p>
+
+<h2>9. Changes</h2>
+<p>We update this page and the effective date at the top. Major changes to how data is handled will be announced in the app first.</p>
+
+<p class="muted">See also: <a href="terms.html">Terms of use</a></p>
+</main>
+</body>
+</html>
